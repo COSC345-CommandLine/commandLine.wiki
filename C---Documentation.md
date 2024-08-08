@@ -8,11 +8,9 @@ This page provides a detailed overview of the contents of `textBox.cpp`, includi
 - [Function List](#function-list)
   - [populateBoxMiddle](#function1)
   - [renderBox](#function2)
-  - [Function3](#function3)
 - [Function Details](#function-details)
-  - [Function1](#function1-1)
-  - [Function2](#function2-1)
-  - [Function3](#function3-1)
+  - [populateBoxMiddle](#function1-1)
+  - [renderBox](#function2-1)
 
 ## Introduction
 
@@ -24,3 +22,7 @@ This documentation covers the main functions defined in `textBox.cpp`. Each func
 
 ```cpp
 void populateBoxMiddle(int boxWidth, int boxHeight, const std::string& content, std::string& borderChar);
+
+#### Description
+
+populateBoxMiddle is used in renderBox() to fill a text box for display with a given string. The string is centered in the box. A known issue is the string is concatenated if it becomes too long. Scroll-able text will be implemented in future versions.
