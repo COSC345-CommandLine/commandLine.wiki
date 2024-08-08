@@ -6,8 +6,8 @@ This page provides a detailed overview of the contents of `textBox.cpp`, includi
 
 - [Introduction](#introduction)
 - [Function List](#function-list)
-  - [Function1](#function1)
-  - [Function2](#function2)
+  - [populateBoxMiddle](#function1)
+  - [renderBox](#function2)
   - [Function3](#function3)
 - [Function Details](#function-details)
   - [Function1](#function1-1)
