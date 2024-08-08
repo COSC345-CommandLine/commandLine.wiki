@@ -1,19 +1,17 @@
-
-
 This document provides an overview and explanation of the functions defined in `textBox.cpp`.
 
 ## Table of Contents
 
 [Introduction](#introduction)
 - [populateBoxMiddle: `std::vector<std::string> populateBoxMiddle(int boxWidth, int boxHeight, const std::string& content, std::string& borderChar)`](#populateBoxMiddle)
-- [renderBox: `void renderBox(int startX, int endX, int startY, int endY, std::string& text, std::string& borderChar)`](#function-int-myfunction2int-a-int-b)
+- [renderBox: `void renderBox(int startX, int endX, int startY, int endY, std::string& text, std::string& borderChar)`](#renderBox)
 - [Function: `std::string myFunction3(const std::string &input)`](#function-stdstring-myfunction3const-stdstring-input)
 
 ## Introduction
 
 This file explains the functions in use in `textBox.cpp`. These are used to create a desired text box at any x or y coords on the screen (given the screen is large enough to accommodate). The text box can also be of a custom size. The main use for this is to display messages, rather than to take input.
 
-## Function: `populateBoxMiddle`
+## populateBoxMiddle: 
 
 **Signature:**
 ```cpp
@@ -29,7 +27,10 @@ populateBoxMiddle makes the box of given x and y lengths, then puts the inputted
 - content: String of desired content to be displayed inside the box
 - borderChar: a nothing feature at the moment, but a potential to have different chars as border elements
 
-## Function: `renderBox`
+
+
+
+## renderBox: 
 **Signature:**
 ```cpp
 void renderBox(int startX, int endX, int startY, int endY, std::string& text, std::string& borderChar);
