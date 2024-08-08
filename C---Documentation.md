@@ -1,31 +1,21 @@
-# C++ File Documentation
+```markdown
+# Documentation for MyCppFile.cpp
 
-This page provides a detailed overview of the contents of `textBox.cpp`, including descriptions and explanations of each function.
+This document provides an overview and explanation of the functions defined in `MyCppFile.cpp`.
 
 ## Table of Contents
 
 - [Introduction](#introduction)
-- [Function List](#function-list)
-  - [populateBoxMiddle](#populateBoxMiddle1)
-  - [renderBox](#renderBox1)
-- [Function Details](#function-details)
-  - [populateBoxMiddle](#populateBoxMiddle1-1)
-  - [renderBox](#renderBox1-1)
+- [Function: `void myFunction1()`](#function-void-myfunction1)
+- [Function: `int myFunction2(int a, int b)`](#function-int-myfunction2int-a-int-b)
+- [Function: `std::string myFunction3(const std::string &input)`](#function-stdstring-myfunction3const-stdstring-input)
 
 ## Introduction
 
-This documentation covers the main functions defined in `textBox.cpp`. Each function is explained in detail, including its purpose, parameters, return values, and any important notes.
+This file contains several functions that perform various operations. Below is a detailed explanation of each function, including its purpose, parameters, and return values.
 
-## Function List
+## Function: `void myFunction1()`
 
-### [populateBoxMiddle](#populateBoxMiddle1)
-
+**Signature:**
 ```cpp
-std::vector<std::string> populateBoxMiddle(int boxWidth, int boxHeight, const std::string& content, std::string& borderChar);
-
-### [renderBox](#renderBox1)
-
-```cpp
-void renderBox(int startX, int endX, int startY, int endY, std::string& text, std::string& borderChar) {
-
-populateBoxMiddle is used in renderBox() to fill a text box for display with a given string. The string is centered in the box. A known issue is the string is concatenated if it becomes too long. Scroll-able text will be implemented in future versions.
+void myFunction1();
