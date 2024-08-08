@@ -20,7 +20,7 @@ This documentation covers the main functions defined in `textBox.cpp`. Each func
 
 ## Function List
 
-### [Function1](#function1-1)
+### [populateBoxMiddle](#function1-1)
 
 ```cpp
 void populateBoxMiddle(int boxWidth, int boxHeight, const std::string& content, std::string& borderChar);
