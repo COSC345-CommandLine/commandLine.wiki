@@ -27,7 +27,7 @@ void getFullScreenDimensions();
 Sets global parameters ***totalConsoleWidth*** and ***totalConsoleHeight***
 
 **Parameters:**
-- extern prameters in `terminalHelpers.hpp`
+- extern parameters in `terminalHelpers.hpp`
 
 
 
@@ -51,9 +51,8 @@ void clearWholeScreen();
 ```
 
 **Description:**
+Removes all printed characters on the command line window. Doesn't actually clear though, but prints empty space.
 
-**Parameters:**
-- extern prameters in `terminalHelpers.hpp`
 
 
 
@@ -62,14 +61,15 @@ void clearWholeScreen();
 
 **Signature:**
 ```cpp
-void clearPartialScreen();
+void clearPartialScreen(int startY, int endY);
 ```
 
 **Description:**
-
+Clears screen for given lines (Y coords)
 
 **Parameters:**
-- extern prameters in `terminalHelpers.hpp`
+- startY: the Y coord for beginning clearing (the line to begin clearing from, clearing moves downwards)
+- endY: the Y coord for ending clearing
 
 
 
@@ -82,7 +82,5 @@ void setFullScreen();
 ```
 
 **Description:**
+Maximizes the console window, include the standard Windows window frame
 
-
-**Parameters:**
-- extern prameters in `terminalHelpers.hpp`
